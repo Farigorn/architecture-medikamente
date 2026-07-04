@@ -1,0 +1,99 @@
+<mxfile host="app.diagrams.net" agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/137.0.0.0 Safari/537.36">
+  <diagram id="05_laboratory_to_be.drawio" name="DFD 5. Интеграция с лабораторией — To-Be">
+    <mxGraphModel dx="2258" dy="1541" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1169" pageHeight="827" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="title" parent="1" style="text;html=1;strokeColor=none;fillColor=none;fontSize=22;fontStyle=1" value="DFD 5. Интеграция с лабораторией — To-Be" vertex="1">
+          <mxGeometry height="40" width="880" x="40" y="-320" as="geometry" />
+        </mxCell>
+        <mxCell id="doctor" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;fontStyle=1" value="Врач" vertex="1">
+          <mxGeometry height="70" width="130" x="-190" y="180" as="geometry" />
+        </mxCell>
+        <mxCell id="process" parent="1" style="ellipse;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;fontStyle=1" value="&lt;font style=&quot;color: light-dark(rgb(0, 0, 0), rgb(254, 254, 254));&quot;&gt;&lt;span style=&quot;background-color: rgb(251, 251, 251);&quot;&gt;Формирование направления&lt;/span&gt;&lt;br style=&quot;border-color: rgb(218, 220, 224); background-color: rgb(251, 251, 251);&quot;&gt;&lt;span style=&quot;background-color: rgb(251, 251, 251);&quot;&gt;и учет анализов&lt;/span&gt;&lt;/font&gt;" vertex="1">
+          <mxGeometry height="100" width="220" x="450" y="240" as="geometry" />
+        </mxCell>
+        <mxCell id="registry" parent="1" style="shape=cylinder3d;whiteSpace=wrap;html=1;boundedLbl=1;backgroundOutline=1;size=15;fillColor=#e1d5e7;strokeColor=#9673a6;fontStyle=1" value="RegistryByDate.xlsx реестр анализов за день" vertex="1">
+          <mxGeometry height="90" width="220" x="650" y="90" as="geometry" />
+        </mxCell>
+        <mxCell id="lab" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;fontStyle=1" value="Лаборатория внешняя система" vertex="1">
+          <mxGeometry height="80" width="170" x="1180" y="240" as="geometry" />
+        </mxCell>
+        <mxCell id="result" parent="1" style="shape=cylinder3d;whiteSpace=wrap;html=1;boundedLbl=1;backgroundOutline=1;size=15;fillColor=#e1d5e7;strokeColor=#9673a6;fontStyle=1" value="Файлы результатов PDF/JPG/Excel" vertex="1">
+          <mxGeometry height="90" width="220" x="670" y="640" as="geometry" />
+        </mxCell>
+        <mxCell id="e1" edge="1" parent="1" source="doctor" style="endArrow=block;html=1;rounded=0;strokeWidth=1.5;strokeColor=#666666;fontSize=11" target="process" value="данные пациента и назначение анализа">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e2" edge="1" parent="1" source="process" style="endArrow=block;html=1;rounded=0;strokeWidth=1.5;strokeColor=#666666;fontSize=11" target="registry" value="запись в реестр">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e3" edge="1" parent="1" source="registry" style="endArrow=block;html=1;rounded=0;strokeWidth=1.5;strokeColor=#666666;fontSize=11" target="lab" value="направление на исследование&lt;br&gt;&lt;b&gt;API + HTTPS/TLS&lt;/b&gt;">
+          <mxGeometry relative="1" x="0.0017" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e4" edge="1" parent="1" source="lab" style="endArrow=block;html=1;rounded=0;strokeWidth=1.5;strokeColor=#666666;fontSize=11" target="result" value="результаты анализа&lt;br&gt;&lt;b&gt;API + HTTPS/TLS&lt;/b&gt;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="ctrl_rbac" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;fontSize=12;" value="RBAC&lt;br&gt;доступ по ролям" vertex="1">
+          <mxGeometry height="60" width="150" x="380" y="-180" as="geometry" />
+        </mxCell>
+        <mxCell id="ctrl_rbac_edge" edge="1" parent="1" source="ctrl_rbac" style="endArrow=block;html=1;rounded=0;dashed=1;strokeColor=#666666;fontSize=11;" target="process" value="к процессу">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="ctrl_audit" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;fontSize=12;" value="Audit Log&lt;br&gt;кто и что сделал" vertex="1">
+          <mxGeometry height="60" width="150" x="50" y="110" as="geometry" />
+        </mxCell>
+        <mxCell id="ctrl_audit_edge" edge="1" parent="1" source="ctrl_audit" style="endArrow=block;html=1;rounded=0;dashed=1;strokeColor=#666666;fontSize=11;" target="process" value="логирование действий">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="ctrl_min" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;fontSize=12;" value="Data minimization&lt;br&gt;только нужные данные" vertex="1">
+          <mxGeometry height="60" width="150" x="-80" y="384" as="geometry" />
+        </mxCell>
+        <mxCell id="ctrl_min_edge" edge="1" parent="1" source="ctrl_min" style="endArrow=block;html=1;rounded=0;dashed=1;strokeColor=#666666;fontSize=11;" target="process" value="к направлению">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="ctrl_tag" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;fontSize=12;" value="TAG: MEDICAL&lt;br&gt;результаты и направления" vertex="1">
+          <mxGeometry height="55" width="190" x="665" y="340" as="geometry" />
+        </mxCell>
+        <mxCell id="ctrl_tag_reg_edge" edge="1" parent="1" source="ctrl_tag" style="endArrow=block;html=1;rounded=0;dashed=1;strokeColor=#666666;fontSize=11;" target="registry" value="тег реестра">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="ctrl_tag_res_edge" edge="1" parent="1" source="ctrl_tag" style="endArrow=block;html=1;rounded=0;dashed=1;strokeColor=#666666;fontSize=11;" target="result" value="тег результатов">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="ctrl_encrypt" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;fontSize=12;" value="Защита хранения&lt;br&gt;шифрование" vertex="1">
+          <mxGeometry height="60" width="170" x="890" y="270" as="geometry" />
+        </mxCell>
+        <mxCell id="ctrl_encrypt_reg_edge" edge="1" parent="1" source="ctrl_encrypt" style="endArrow=block;html=1;rounded=0;dashed=1;strokeColor=#666666;fontSize=11;" target="registry" value="к реестру">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="ctrl_encrypt_res_edge" edge="1" parent="1" source="ctrl_encrypt" style="endArrow=block;html=1;rounded=0;dashed=1;strokeColor=#666666;fontSize=11;" target="result" value="к файлам результатов">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="ctrl_tls" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;fontSize=12;" value="HTTPS/TLS&lt;br&gt;защита передачи" vertex="1">
+          <mxGeometry height="55" width="160" x="1470" y="70" as="geometry" />
+        </mxCell>
+        <mxCell id="ctrl_tls_lab_edge" edge="1" parent="1" source="ctrl_tls" style="endArrow=block;html=1;rounded=0;dashed=1;strokeColor=#666666;fontSize=11;" target="lab" value="к обмену с лабораторией">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="ctrl_mask" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;fontSize=12;" value="Маскирование PII&lt;br&gt;передавать минимум ПДн" vertex="1">
+          <mxGeometry height="60" width="190" x="1200" y="-10" as="geometry" />
+        </mxCell>
+        <mxCell id="ctrl_mask_edge" edge="1" parent="1" source="ctrl_mask" style="endArrow=block;html=1;rounded=0;dashed=1;strokeColor=#666666;fontSize=11;" target="lab" value="к данным в лабораторию">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="ctrl_lineage" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;fontSize=12;" value="Data Lineage&lt;br&gt;отслеживание движения данных" vertex="1">
+          <mxGeometry height="60" width="210" x="1360" y="520" as="geometry" />
+        </mxCell>
+        <mxCell id="ctrl_lineage_lab_edge" edge="1" parent="1" source="ctrl_lineage" style="endArrow=block;html=1;rounded=0;dashed=1;strokeColor=#666666;fontSize=11;" target="lab" value="к обмену">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="ctrl_lineage_res_edge" edge="1" parent="1" source="ctrl_lineage" style="endArrow=block;html=1;rounded=0;dashed=1;strokeColor=#666666;fontSize=11;" target="result" value="к результатам">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

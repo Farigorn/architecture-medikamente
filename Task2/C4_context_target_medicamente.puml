@@ -1,0 +1,51 @@
+@startuml
+!include https://raw.githubusercontent.com/plantuml-stdlib/C4-PlantUML/master/C4_Context.puml
+
+title C4 Context – целевая архитектура\n"Медикаменте" (To-Be)
+
+Person(patient, "Пациент", "Записывается на приём, видит свои данные")
+Person(admin, "Ресепшен", "Регистрирует пациентов и ведёт запись")
+Person(doctor, "Врач", "Ведёт приём и работает с медкартой")
+Person(cashier, "Кассир", "Принимает оплату")
+Person(accountant, "Бухгалтер", "Ведёт бухгалтерский учёт")
+Person(storekeeper, "Склад", "Ведёт учёт ТМЦ")
+Person(analyst, "Аналитик", "Строит отчёты и аналитику")
+
+System_Ext(lab, "Лаборатория", "Внешняя лаборатория анализов")
+System_Ext(oneC, "1С", "Бухгалтерия и учёт ТМЦ")
+System_Ext(kkm, "ККМ", "Контрольно-кассовая машина")
+
+System_Boundary(medikamente, "Медикаменте") {
+    System(med_system, "Медицинская система", "Единая система для пациентов, записей, медкарт, оплат и интеграций")
+    System(privacy_layer, "Слой защиты данных", "RBAC/ABAC, согласия, теги данных, аудит, Data Lineage, мониторинг")
+    System(analytics_layer, "Аналитический слой", "Data Lake, BI, ML/AI. Работает только с обезличенными данными")
+}
+
+Rel(patient, med_system, "ЛК, самозапись, просмотр своих данных", "HTTPS")
+Rel(admin, med_system, "Регистрация пациента, запись к врачу", "HTTPS")
+Rel(doctor, med_system, "Расписание, медкарта, заключения", "HTTPS")
+Rel(cashier, med_system, "Приём оплаты", "HTTPS")
+
+Rel(accountant, oneC, "Бухгалтерский учёт")
+Rel(storekeeper, oneC, "Учёт ТМЦ")
+Rel(analyst, analytics_layer, "Отчёты, BI/ML/AI")
+
+Rel(med_system, lab, "Направления и результаты анализов", "API / HTTPS")
+Rel(med_system, oneC, "Данные оплат и документов")
+Rel(oneC, kkm, "Данные оплаты")
+
+Rel(med_system, privacy_layer, "Проверка доступа, аудит, теги, согласия")
+Rel(med_system, analytics_layer, "Обезличенные данные")
+Rel(privacy_layer, analytics_layer, "Контроль обезличивания и происхождения данных")
+
+note right of privacy_layer
+Privacy by Design:
+- доступ по ролям;
+- минимизация данных;
+- согласия пациентов;
+- теги PII / MEDICAL / FINANCE;
+- аудит действий;
+- контроль движения данных.
+end note
+
+@enduml

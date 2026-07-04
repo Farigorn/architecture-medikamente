@@ -1,0 +1,249 @@
+<mxfile host="app.diagrams.net">
+  <diagram id="task4-ishikawa" name="Ishikawa">
+    <mxGraphModel dx="1013" dy="663" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1920" pageHeight="1080" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="tail" parent="1" style="ellipse;html=1;aspect=fixed;opacity=0;fillOpacity=0;strokeOpacity=0;" value="" vertex="1">
+          <mxGeometry height="2" width="2" x="160" y="500" as="geometry" />
+        </mxCell>
+        <mxCell id="headpoint" parent="1" style="ellipse;html=1;aspect=fixed;opacity=0;fillOpacity=0;strokeOpacity=0;" value="" vertex="1">
+          <mxGeometry height="2" width="2" x="1450" y="500" as="geometry" />
+        </mxCell>
+        <mxCell id="spine" edge="1" parent="1" source="tail" style="edgeStyle=none;rounded=0;html=1;endArrow=none;startArrow=none;fontSize=12;strokeWidth=3;endArrow=block;endFill=1;" target="head" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="head" parent="1" style="shape=hexagon;perimeter=hexagonPerimeter2;whiteSpace=wrap;html=1;fontStyle=1;fontSize=15;align=center;verticalAlign=middle;" value="Снижение производительности&lt;br&gt;и работоспособности системы&lt;br&gt;при миграции" vertex="1">
+          <mxGeometry height="125" width="330" x="1520" y="438.5" as="geometry" />
+        </mxCell>
+        <mxCell id="infra" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fontStyle=1;fontSize=15;align=center;verticalAlign=middle;" value="Инфраструктура" vertex="1">
+          <mxGeometry height="55" width="240" x="260" y="170" as="geometry" />
+        </mxCell>
+        <mxCell id="infra_attach" parent="1" style="ellipse;html=1;aspect=fixed;opacity=0;fillOpacity=0;strokeOpacity=0;" value="" vertex="1">
+          <mxGeometry height="2" width="2" x="420" y="500" as="geometry" />
+        </mxCell>
+        <mxCell id="infra_bone" edge="1" parent="1" source="infra" style="edgeStyle=none;rounded=0;html=1;endArrow=none;startArrow=none;fontSize=12;strokeWidth=2;" target="infra_attach" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="infra_p0" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fontSize=12;align=left;verticalAlign=middle;" value="• Один физический сервер" vertex="1">
+          <mxGeometry height="48" width="280" x="240" y="259" as="geometry" />
+        </mxCell>
+        <mxCell id="infra_pe0" edge="1" parent="1" source="infra_p0" style="edgeStyle=none;rounded=0;html=1;endArrow=none;startArrow=none;fontSize=12;dashed=1;" target="infra" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="infra_p1" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fontSize=12;align=left;verticalAlign=middle;" value="• Сервер находится в офисе" vertex="1">
+          <mxGeometry height="48" width="280" x="240" y="330" as="geometry" />
+        </mxCell>
+        <mxCell id="infra_pe1" edge="1" parent="1" source="infra_p1" style="edgeStyle=none;rounded=0;html=1;endArrow=none;startArrow=none;fontSize=12;dashed=1;" target="infra" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="b1q-sKkGEZsqD5EAG9TC-6" edge="1" parent="1" source="infra_p2" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="379.8571428571429" y="470" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="infra_p2" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fontSize=12;align=left;verticalAlign=middle;" value="• Один сервер не рассчитан на пятикратный рост данных и открытие филиалов" vertex="1">
+          <mxGeometry height="48" width="280" x="240" y="417" as="geometry" />
+        </mxCell>
+        <mxCell id="infra_pe2" edge="1" parent="1" style="edgeStyle=none;rounded=0;html=1;endArrow=none;startArrow=none;fontSize=12;dashed=1;" value="">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="379.29" y="405" />
+            </Array>
+            <mxPoint x="379.29" y="452" as="sourcePoint" />
+            <mxPoint x="379.29" y="259.9999999999999" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="data" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fontStyle=1;fontSize=15;align=center;verticalAlign=middle;" value="Данные" vertex="1">
+          <mxGeometry height="55" width="240" x="610" y="170" as="geometry" />
+        </mxCell>
+        <mxCell id="data_attach" parent="1" style="ellipse;html=1;aspect=fixed;opacity=0;fillOpacity=0;strokeOpacity=0;" value="" vertex="1">
+          <mxGeometry height="2" width="2" x="760" y="500" as="geometry" />
+        </mxCell>
+        <mxCell id="data_bone" edge="1" parent="1" source="data" style="edgeStyle=none;rounded=0;html=1;endArrow=none;startArrow=none;fontSize=12;strokeWidth=2;" target="data_attach" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="data_p0" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fontSize=12;align=left;verticalAlign=middle;" value="• Excel, JPG, PDF и 1С" vertex="1">
+          <mxGeometry height="48" width="280" x="590" y="245" as="geometry" />
+        </mxCell>
+        <mxCell id="data_pe0" edge="1" parent="1" source="data_p0" style="edgeStyle=none;rounded=0;html=1;endArrow=none;startArrow=none;fontSize=12;dashed=1;" target="data" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="data_p1" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fontSize=12;align=left;verticalAlign=middle;" value="• Разные форматы, возможные дубли и неполные данные" vertex="1">
+          <mxGeometry height="48" width="280" x="590" y="307" as="geometry" />
+        </mxCell>
+        <mxCell id="data_pe1" edge="1" parent="1" source="data_p1" style="edgeStyle=none;rounded=0;html=1;endArrow=none;startArrow=none;fontSize=12;dashed=1;" target="data" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="data_p2" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fontSize=12;align=left;verticalAlign=middle;" value="• Риск ошибок и потери данных при переносе" vertex="1">
+          <mxGeometry height="48" width="280" x="590" y="369" as="geometry" />
+        </mxCell>
+        <mxCell id="data_pe2" edge="1" parent="1" source="data_p2" style="edgeStyle=none;rounded=0;html=1;endArrow=none;startArrow=none;fontSize=12;dashed=1;" target="data" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="integration" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fontStyle=1;fontSize=15;align=center;verticalAlign=middle;" value="Интеграции и каналы связи" vertex="1">
+          <mxGeometry height="55" width="240" x="960" y="170" as="geometry" />
+        </mxCell>
+        <mxCell id="integration_attach" parent="1" style="ellipse;html=1;aspect=fixed;opacity=0;fillOpacity=0;strokeOpacity=0;" value="" vertex="1">
+          <mxGeometry height="2" width="2" x="1100" y="500" as="geometry" />
+        </mxCell>
+        <mxCell id="integration_bone" edge="1" parent="1" source="integration" style="edgeStyle=none;rounded=0;html=1;endArrow=none;startArrow=none;fontSize=12;strokeWidth=2;" target="integration_attach" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="integration_p0" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fontSize=12;align=left;verticalAlign=middle;" value="• Файловый режим 1С усложняет интеграцию с новой системой" vertex="1">
+          <mxGeometry height="48" width="280" x="940" y="245" as="geometry" />
+        </mxCell>
+        <mxCell id="integration_pe0" edge="1" parent="1" source="integration_p0" style="edgeStyle=none;rounded=0;html=1;endArrow=none;startArrow=none;fontSize=12;dashed=1;" target="integration" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="integration_p1" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fontSize=12;align=left;verticalAlign=middle;" value="• ККМ завязаны на TCP/IP и OLE" vertex="1">
+          <mxGeometry height="48" width="280" x="940" y="307" as="geometry" />
+        </mxCell>
+        <mxCell id="integration_pe1" edge="1" parent="1" source="integration_p1" style="edgeStyle=none;rounded=0;html=1;endArrow=none;startArrow=none;fontSize=12;dashed=1;" target="integration" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="integration_p2" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fontSize=12;align=left;verticalAlign=middle;" value="• API лаборатории и новые филиалы зависят от стабильности каналов связи" vertex="1">
+          <mxGeometry height="48" width="280" x="940" y="369" as="geometry" />
+        </mxCell>
+        <mxCell id="integration_pe2" edge="1" parent="1" source="integration_p2" style="edgeStyle=none;rounded=0;html=1;endArrow=none;startArrow=none;fontSize=12;dashed=1;" target="integration" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="software" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fontStyle=1;fontSize=15;align=center;verticalAlign=middle;" value="Программное обеспечение" vertex="1">
+          <mxGeometry height="55" width="240" x="240" y="810" as="geometry" />
+        </mxCell>
+        <mxCell id="software_attach" parent="1" style="ellipse;html=1;aspect=fixed;opacity=0;fillOpacity=0;strokeOpacity=0;" value="" vertex="1">
+          <mxGeometry height="2" width="2" x="420" y="500" as="geometry" />
+        </mxCell>
+        <mxCell id="software_bone" edge="1" parent="1" source="software_p0" style="edgeStyle=none;rounded=0;html=1;endArrow=none;startArrow=none;fontSize=12;strokeWidth=2;" target="software_attach" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="software_pe0" edge="1" parent="1" source="software_p0" style="edgeStyle=none;rounded=0;html=1;endArrow=none;startArrow=none;fontSize=12;dashed=1;" target="software" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="software_p1" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fontSize=12;align=left;verticalAlign=middle;" value="• Перенос логики записи, оплаты и медицинских карт" vertex="1">
+          <mxGeometry height="48" width="280" x="230" y="610" as="geometry" />
+        </mxCell>
+        <mxCell id="software_pe1" edge="1" parent="1" source="software_p1" style="edgeStyle=none;rounded=0;html=1;endArrow=none;startArrow=none;fontSize=12;dashed=1;" target="software" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="software_pe2" edge="1" parent="1" source="software_p2" style="edgeStyle=none;rounded=0;html=1;endArrow=none;startArrow=none;fontSize=12;dashed=1;" target="software" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="performance" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fontStyle=1;fontSize=15;align=center;verticalAlign=middle;" value="Производительность" vertex="1">
+          <mxGeometry height="55" width="240" x="600" y="980" as="geometry" />
+        </mxCell>
+        <mxCell id="performance_attach" parent="1" style="ellipse;html=1;aspect=fixed;opacity=0;fillOpacity=0;strokeOpacity=0;" value="" vertex="1">
+          <mxGeometry height="2" width="2" x="760" y="500" as="geometry" />
+        </mxCell>
+        <mxCell id="performance_bone" edge="1" parent="1" source="performance_p1" style="edgeStyle=none;rounded=0;html=1;endArrow=none;startArrow=none;fontSize=12;strokeWidth=2;" target="performance_attach" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="performance_pe1" edge="1" parent="1" source="performance_p2" style="edgeStyle=none;rounded=0;html=1;endArrow=none;startArrow=none;fontSize=12;dashed=1;" target="performance" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="performance_pe2" edge="1" parent="1" source="performance_p2" style="edgeStyle=none;rounded=0;html=1;endArrow=none;startArrow=none;fontSize=12;dashed=1;" target="performance" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="migration" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fontStyle=1;fontSize=15;align=center;verticalAlign=middle;" value="Процесс миграции" vertex="1">
+          <mxGeometry height="55" width="240" x="961" y="840" as="geometry" />
+        </mxCell>
+        <mxCell id="migration_attach" parent="1" style="ellipse;html=1;aspect=fixed;opacity=0;fillOpacity=0;strokeOpacity=0;" value="" vertex="1">
+          <mxGeometry height="2" width="2" x="1100" y="500" as="geometry" />
+        </mxCell>
+        <mxCell id="migration_bone" edge="1" parent="1" source="migration" style="edgeStyle=none;rounded=0;html=1;endArrow=none;startArrow=none;fontSize=12;strokeWidth=2;" target="migration_attach" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="migration_p0" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fontSize=12;align=left;verticalAlign=middle;" value="• Параллельная работа старых файлов, 1С и новой системы" vertex="1">
+          <mxGeometry height="48" width="280" x="980" y="515.5" as="geometry" />
+        </mxCell>
+        <mxCell id="migration_pe0" edge="1" parent="1" source="migration_p0" style="edgeStyle=none;rounded=0;html=1;endArrow=none;startArrow=none;fontSize=12;dashed=1;" target="migration" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="migration_p1" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fontSize=12;align=left;verticalAlign=middle;" value="• Двойной ввод и рассинхронизация данных" vertex="1">
+          <mxGeometry height="48" width="280" x="961" y="571" as="geometry" />
+        </mxCell>
+        <mxCell id="migration_pe1" edge="1" parent="1" source="migration_p1" style="edgeStyle=none;rounded=0;html=1;endArrow=none;startArrow=none;fontSize=12;dashed=1;" target="migration" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="migration_p2" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fontSize=12;align=left;verticalAlign=middle;" value="• Необходимость проверить полноту переноса" vertex="1">
+          <mxGeometry height="48" width="280" x="980" y="710" as="geometry" />
+        </mxCell>
+        <mxCell id="migration_pe2" edge="1" parent="1" source="migration_p2" style="edgeStyle=none;rounded=0;html=1;endArrow=none;startArrow=none;fontSize=12;dashed=1;" target="migration" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="staff" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fontStyle=1;fontSize=15;align=center;verticalAlign=middle;" value="Персонал" vertex="1">
+          <mxGeometry height="55" width="240" x="1310" y="130" as="geometry" />
+        </mxCell>
+        <mxCell id="staff_attach" parent="1" style="ellipse;html=1;aspect=fixed;opacity=0;fillOpacity=0;strokeOpacity=0;" value="" vertex="1">
+          <mxGeometry height="2" width="2" x="1320" y="500" as="geometry" />
+        </mxCell>
+        <mxCell id="staff_bone" edge="1" parent="1" source="staff" style="edgeStyle=none;rounded=0;html=1;endArrow=none;startArrow=none;fontSize=12;strokeWidth=2;" target="staff_attach" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="staff_p0" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fontSize=12;align=left;verticalAlign=middle;" value="• IT-отдел состоит из трёх человек" vertex="1">
+          <mxGeometry height="48" width="280" x="1322" y="259" as="geometry" />
+        </mxCell>
+        <mxCell id="staff_pe0" edge="1" parent="1" source="staff_p0" style="edgeStyle=none;rounded=0;html=1;endArrow=none;startArrow=none;fontSize=12;dashed=1;" target="staff" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="staff_p1" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fontSize=12;align=left;verticalAlign=middle;" value="• Технический директор совмещает роль архитектора" vertex="1">
+          <mxGeometry height="48" width="280" x="1311" y="330" as="geometry" />
+        </mxCell>
+        <mxCell id="staff_pe1" edge="1" parent="1" source="staff_p1" style="edgeStyle=none;rounded=0;html=1;endArrow=none;startArrow=none;fontSize=12;dashed=1;" target="staff" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="staff_p2" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fontSize=12;align=left;verticalAlign=middle;" value="• Небольшой команде нужно сопровождать старую и новую системы" vertex="1">
+          <mxGeometry height="48" width="280" x="1310" y="392" as="geometry" />
+        </mxCell>
+        <mxCell id="staff_pe2" edge="1" parent="1" source="staff_p2" style="edgeStyle=none;rounded=0;html=1;endArrow=none;startArrow=none;fontSize=12;dashed=1;" target="staff" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="performance_p3" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fontSize=12;align=left;verticalAlign=middle;" value="• Шифрование, аудит и мониторинг создают дополнительную нагрузку" vertex="1">
+          <mxGeometry height="48" width="280" x="580" y="762" as="geometry" />
+        </mxCell>
+        <mxCell id="performance_pe3" edge="1" parent="1" source="performance_p3" style="edgeStyle=none;rounded=0;html=1;endArrow=none;startArrow=none;fontSize=12;dashed=1;" target="performance" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="b1q-sKkGEZsqD5EAG9TC-2" edge="1" parent="1" source="performance_p1" style="edgeStyle=none;rounded=0;html=1;endArrow=none;startArrow=none;fontSize=12;dashed=1;" target="performance_p2" value="">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="739" y="605" as="sourcePoint" />
+            <mxPoint x="721" y="980" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="performance_p2" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fontSize=12;align=left;verticalAlign=middle;" value="• Портал, мобильное приложение и BI/ML/AI увеличивают нагрузку" vertex="1">
+          <mxGeometry height="48" width="280" x="580" y="635.5" as="geometry" />
+        </mxCell>
+        <mxCell id="b1q-sKkGEZsqD5EAG9TC-3" edge="1" parent="1" source="performance" style="edgeStyle=none;rounded=0;html=1;endArrow=none;startArrow=none;fontSize=12;strokeWidth=2;" target="performance_p1" value="">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="720" y="730" />
+            </Array>
+            <mxPoint x="722" y="980" as="sourcePoint" />
+            <mxPoint x="761" y="502" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="performance_p1" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fontSize=12;align=left;verticalAlign=middle;" value="• Рост числа клиентов и сотрудников" vertex="1">
+          <mxGeometry height="48" width="280" x="590" y="543" as="geometry" />
+        </mxCell>
+        <mxCell id="b1q-sKkGEZsqD5EAG9TC-4" edge="1" parent="1" source="software" style="edgeStyle=none;rounded=0;html=1;endArrow=none;startArrow=none;fontSize=12;strokeWidth=2;" target="software_p2" value="">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="365" y="810" as="sourcePoint" />
+            <mxPoint x="421" y="502" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="software_p2" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fontSize=12;align=left;verticalAlign=middle;" value="• Ошибки при разделении бизнес-логики между новыми компонентами" vertex="1">
+          <mxGeometry height="48" width="280" x="220" y="683.5" as="geometry" />
+        </mxCell>
+        <mxCell id="b1q-sKkGEZsqD5EAG9TC-5" edge="1" parent="1" source="software_p2" style="edgeStyle=none;rounded=0;html=1;endArrow=none;startArrow=none;fontSize=12;strokeWidth=2;" target="software_p0" value="">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="367" y="684" as="sourcePoint" />
+            <mxPoint x="421" y="502" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="software_p0" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fontSize=12;align=left;verticalAlign=middle;" value="• Перенос ручных процессов в новую систему" vertex="1">
+          <mxGeometry height="48" width="280" x="240" y="540" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
